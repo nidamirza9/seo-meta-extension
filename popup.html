@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SEO Meta Inspector</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div class="title">SEO Meta Inspector</div>
+        <div class="subtitle">Analyze current tab or fetch a URL</div>
+      </header>
+
+      <section class="controls">
+        <label class="field">
+          <span class="label">Page URL</span>
+          <input id="urlInput" class="input" type="url" placeholder="https://example.com" autocomplete="off" />
+        </label>
+
+        <div class="buttons">
+          <button id="analyzeTabBtn" class="btn btn-primary" type="button">Analyze current tab</button>
+          <button id="fetchUrlBtn" class="btn" type="button">Fetch this URL</button>
+        </div>
+
+        <div class="row">
+          <button id="copyJsonBtn" class="btn btn-small" type="button" disabled>Copy JSON</button>
+          <span id="status" class="status" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section class="results">
+        <div id="results" class="resultsInner"></div>
+      </section>
+    </main>
+
+    <script src="extractor.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
+

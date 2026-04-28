@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "SEO Meta Inspector",
+  "version": "1.0.0",
+  "description": "Fetch a page URL and list SEO-relevant metadata fields found on the page.",
+  "action": {
+    "default_title": "SEO Meta Inspector",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "tabs"],
+  "host_permissions": ["<all_urls>"]
+}
+
